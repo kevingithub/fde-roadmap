@@ -37,6 +37,11 @@ badcase 收集渠道：用户点踩、人工复核发现、评测失败样本。
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Your AI Product Needs Evals（Hamel Husain）](https://hamel.dev/blog/posts/evals/)：从错误分析出发建评测集
+- 本仓库：[模板 rag-eval](../../templates/rag-eval/)：把 badcase 加进 golden.jsonl，重跑看分数变化
+
 ---
 
 ← 上一课：[故障降级与兜底](llmops-4.md) · 下一课：[LLMOps 综合演习](llmops-6.md) →

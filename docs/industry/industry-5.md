@@ -37,6 +37,12 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- 本仓库：[模板 rag-eval](../../templates/rag-eval/)：知识库问答的评测方法，验收指标可以直接沿用
+- [vLLM · OpenAI-Compatible Server](https://docs.vllm.ai/en/stable/serving/openai_compatible_server/)：政企客户常见的私有化部署诉求
+- 本仓库：[面试准备 · 现场 case 演练](../../interview/case-drills.md)：现场 case 演练第 6 个场景是政务服务窗口
+
 ---
 
 ← 上一课：[金融、医疗等强监管场景](industry-4.md) · 下一课：[行业方案综合实战](industry-6.md) →

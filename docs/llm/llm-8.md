@@ -37,6 +37,11 @@ prompt v1 在 20 条黄金集上对 13 条，v2 对 16 条，且错的 4 条里�
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Your AI Product Needs Evals（Hamel Husain）](https://hamel.dev/blog/posts/evals/)：怎么搭一套真正能改进产品的评测，从单元测试到人工评审
+- 本仓库：[模板 rag-eval](../../templates/rag-eval/)：黄金测试集 + 两版分数对比表的现成例子
+
 ---
 
 ← 上一课：[模型选型与成本核算](llm-7.md) · 下一课：[幻觉、拒答与可靠性](llm-9.md) →

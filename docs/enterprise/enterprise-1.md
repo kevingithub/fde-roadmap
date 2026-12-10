@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [roadmap.sh · Forward Deployed Engineer](https://roadmap.sh/forward-deployed-engineer)：FDE 路线图里「接入客户系统」「处理真实世界的脏数据」等节点
+- [What are Forward Deployed Engineers（The Pragmatic Engineer）](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers)：FDE 进入客户现场后，第一周通常在做什么
+
 ---
 
 下一课：[企业微信 / 飞书 / 钉钉开放平台](enterprise-2.md) →

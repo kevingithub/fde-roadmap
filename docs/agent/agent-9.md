@@ -37,6 +37,11 @@ trace 是把 Agent 每一步的思考、工具调用、结果、耗时、token �
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Langfuse 文档（开源的 LLM 追踪、评测、Prompt 管理）](https://langfuse.com/docs)：开源的追踪和评测平台，可以自己部署
+- [Writing effective tools for agents（Anthropic）](https://www.anthropic.com/engineering/writing-tools-for-agents)：用评测来改进工具和 Agent 的完整流程
+
 ---
 
 ← 上一课：[人机协同 HITL](agent-8.md) · 下一课：[失败恢复与自纠错](agent-10.md) →

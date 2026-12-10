@@ -37,6 +37,12 @@ temperature 控制输出的随机程度：越低越稳定、越可复现，越�
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Structured model outputs（OpenAI 文档）](https://developers.openai.com/api/docs/guides/structured-outputs)：结构化输出和 JSON 模式的区别、怎么处理拒答和输出被截断
+- [火山方舟 · 兼容 OpenAI SDK](https://www.volcengine.com/docs/82379/1330626)：用火山方舟调用豆包等模型，改 base_url 就能接上
+- 本仓库：[模板 ark-quickstart](../../templates/ark-quickstart/)：需求抽成 JSON + 解析失败自动重试，可以直接当本课作业的起点
+
 ---
 
 下一课：[Prompt 工程与上下文设计](llm-2.md) →

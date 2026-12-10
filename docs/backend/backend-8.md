@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [十二要素应用（The Twelve-Factor App 中文版）](https://12factor.net/zh_cn/)：端口绑定、日志、开发和线上环境保持一致
+- [Docker Compose Quickstart](https://docs.docker.com/compose/gettingstarted/)：部署到云服务器时，同一份 compose 文件可以直接复用
+
 ---
 
 ← 上一课：[Docker 打包](backend-7.md) · 下一课：[API 对接客户系统](backend-9.md) →

@@ -37,6 +37,11 @@ RPA（模拟人操作界面）是最后手段：慢、脆、改版就崩，还�
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Playwright for Python](https://playwright.dev/python/docs/intro)：实在没有接口时，浏览器自动化是最后的办法，先弄清它的边界
+- [roadmap.sh · Forward Deployed Engineer](https://roadmap.sh/forward-deployed-engineer)：路线图里关于对接客户老系统的节点
+
 ---
 
 ← 上一课：[SSO 单点登录与组织权限同步](enterprise-3.md) · 下一课：[数据同步、幂等与对账](enterprise-5.md) →

@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- 本仓库：[业务模板 · 访谈记录](../../templates/biz/interview-notes.md)：访谈提纲可以直接复用
+- [《前线部署工程师》（范冰，免费在线阅读）](https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer)：梳理了 FDE 的来龙去脉和国内外实践者的经验，换行业时也用得上
+
 ---
 
 下一课：[零售与电商场景](industry-2.md) →

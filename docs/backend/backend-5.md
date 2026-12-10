@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [FastAPI 中文教程](https://fastapi.tiangolo.com/zh/tutorial/)：教程里有处理文件上传的章节
+- [十二要素应用（The Twelve-Factor App 中文版）](https://12factor.net/zh_cn/)：第四条「把后端服务当作附加资源」：对象存储也应该能随时替换
+
 ---
 
 ← 上一课：[登录与权限](backend-4.md) · 下一课：[异步任务与定时任务](backend-6.md) →

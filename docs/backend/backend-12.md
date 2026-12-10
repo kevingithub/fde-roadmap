@@ -37,6 +37,11 @@ README 与运维说明：怎么部署、怎么配置、怎么看日志、挂了�
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [十二要素应用（The Twelve-Factor App 中文版）](https://12factor.net/zh_cn/)：上线前对照检查一遍
+- [OWASP Authentication Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)：鉴权部分的检查清单
+
 ---
 
 ← 上一课：[性能与成本优化](backend-11.md)

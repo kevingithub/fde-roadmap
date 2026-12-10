@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [LiteLLM · Router（负载均衡、路由、预算）](https://docs.litellm.ai/docs/routing)：开源网关：按模型路由、设预算、限流
+- [Building effective agents（Anthropic）](https://www.anthropic.com/engineering/building-effective-agents)：「Routing」一节：按难度分配大小模型
+
 ---
 
 ← 上一课：[上线监控：质量、延迟、成本、错误率](llmops-1.md) · 下一课：[版本管理、灰度与回滚](llmops-3.md) →

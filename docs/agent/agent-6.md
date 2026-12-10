@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [How we built our multi-agent research system（Anthropic）](https://www.anthropic.com/engineering/multi-agent-research-system)：多 Agent 什么时候值得用：收益、代价（token 消耗大幅增加）和工程坑
+- [Building effective agents（Anthropic）](https://www.anthropic.com/engineering/building-effective-agents)：多 Agent 之前，先确认单个 Agent 或固定工作流是否已经够用
+
 ---
 
 ← 上一课：[记忆与上下文管理](agent-5.md) · 下一课：[接入企业入口](agent-7.md) →

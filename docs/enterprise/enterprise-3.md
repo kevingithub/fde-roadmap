@@ -37,6 +37,11 @@ OAuth2 管授权（允许应用代表你做事），OIDC 在它之上加身份�
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [OAuth 2 Simplified（Aaron Parecki）](https://aaronparecki.com/oauth-2-simplified/)：OAuth 2.0 各种授权流程的通俗讲解
+- [An Illustrated Guide to OAuth and OpenID Connect（Okta）](https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-OAuth-and-oidc)：图解 OAuth 和 OIDC 的区别：一个管授权，一个管登录
+
 ---
 
 ← 上一课：[企业微信 / 飞书 / 钉钉开放平台](enterprise-2.md) · 下一课：[没有 API 的老系统怎么对接](enterprise-4.md) →

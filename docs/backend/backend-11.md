@@ -37,6 +37,10 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Google SRE Book 目录](https://sre.google/sre-book/table-of-contents/)：第 21、22 章讲过载处理和级联故障
+
 ---
 
 ← 上一课：[监控、备份与排障](backend-10.md) · 下一课：[后端综合实战](backend-12.md) →

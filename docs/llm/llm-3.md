@@ -37,6 +37,12 @@ top-k 是每次召回几条：k 太小容易漏掉答案，k 太大把无关内�
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [pgvector](https://github.com/pgvector/pgvector)：已经在用 Postgres 时最省事的向量检索方案
+- [Introducing Contextual Retrieval（Anthropic）](https://www.anthropic.com/engineering/contextual-retrieval)：前半部分讲了向量检索和 BM25 各自擅长什么
+- 本仓库：[模板 rag-eval](../../templates/rag-eval/)：离线就能跑的检索评测，能看到关键词检索在哪些问题上失手
+
 ---
 
 ← 上一课：[Prompt 工程与上下文设计](llm-2.md) · 下一课：[RAG 切分与索引](llm-4.md) →

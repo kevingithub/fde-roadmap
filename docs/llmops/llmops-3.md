@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Langfuse 文档（开源的 LLM 追踪、评测、Prompt 管理）](https://langfuse.com/docs)：Prompt 版本管理，支持一键发布和回滚
+- [Your AI Product Needs Evals（Hamel Husain）](https://hamel.dev/blog/posts/evals/)：每次改动都要跑回归评测
+
 ---
 
 ← 上一课：[成本治理与模型路由](llmops-2.md) · 下一课：[故障降级与兜底](llmops-4.md) →

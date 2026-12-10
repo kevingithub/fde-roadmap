@@ -37,6 +37,12 @@ rerank 是对召回的候选再精排一遍：用更贵的模型逐条判断「�
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Introducing Contextual Retrieval（Anthropic）](https://www.anthropic.com/engineering/contextual-retrieval)：BM25 + 向量混合检索，再加重排，错误率能降多少
+- [FlagEmbedding（BGE 向量与重排模型）](https://github.com/FlagOpen/FlagEmbedding)：BGE 系列向量和重排模型，中文效果好，可以本地部署
+- 本仓库：[模板 rag-eval](../../templates/rag-eval/)：BM25、向量、混合检索（RRF）放在同一张表里对比
+
 ---
 
 ← 上一课：[RAG 切分与索引](llm-4.md) · 下一课：[工具调用 Function Calling](llm-6.md) →

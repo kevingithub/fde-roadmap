@@ -37,6 +37,11 @@ JWT 是无状态令牌：登录后发一个签名过的令牌，之后每次请�
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [OWASP Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)：密码怎么哈希、加盐，哪些算法不能用
+- [OWASP Authentication Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)：登录、会话、找回密码的安全要点
+
 ---
 
 ← 上一课：[数据库与 ORM](backend-3.md) · 下一课：[文件上传与对象存储](backend-5.md) →

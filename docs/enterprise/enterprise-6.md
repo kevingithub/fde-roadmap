@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [飞书 · 自定义机器人使用指南](https://open.feishu.cn/document/client-docs/bot-v3/add-custom-bot)：入口部分
+- [OAuth 2 Simplified（Aaron Parecki）](https://aaronparecki.com/oauth-2-simplified/)：身份部分
+
 ---
 
 ← 上一课：[数据同步、幂等与对账](enterprise-5.md)

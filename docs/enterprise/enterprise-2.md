@@ -37,6 +37,12 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [飞书 · 自定义机器人使用指南](https://open.feishu.cn/document/client-docs/bot-v3/add-custom-bot)：飞书群机器人的接入方式
+- [企业微信 · 群机器人配置说明](https://developer.work.weixin.qq.com/document/path/91770)：企业微信群机器人的接入方式
+- 本仓库：[国内平台专章 4 · 飞书](../../docs/cn-stack/cn-4.md)：群机器人和应用机器人的区别，以及什么时候用哪个
+
 ---
 
 ← 上一课：[企业系统地图：ERP、CRM、OA 各管什么](enterprise-1.md) · 下一课：[SSO 单点登录与组织权限同步](enterprise-3.md) →

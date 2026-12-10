@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Langfuse 文档（开源的 LLM 追踪、评测、Prompt 管理）](https://langfuse.com/docs)：全链路追踪记录可以直接用来回答「谁在什么时候问了什么」
+- [Google SRE Book 目录](https://sre.google/sre-book/table-of-contents/)：第 14 章讲事故管理，第 15 章讲复盘
+
 ---
 
 ← 上一课：[合规基础：个保法与数据出境](security-4.md) · 下一课：[安全评审演练](security-6.md) →

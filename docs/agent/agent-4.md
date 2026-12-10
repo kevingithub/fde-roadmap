@@ -37,6 +37,11 @@ plan-and-execute 是先让模型（或人）把大任务拆成子任务清单，
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Building effective agents（Anthropic）](https://www.anthropic.com/engineering/building-effective-agents)：「Orchestrator-workers」一节：子任务事先不确定时怎么拆
+- [How we built our multi-agent research system（Anthropic）](https://www.anthropic.com/engineering/multi-agent-research-system)：一个真实的生产系统怎么做任务拆解和分派
+
 ---
 
 ← 上一课：[Dify / n8n 低代码工作流](agent-3.md) · 下一课：[记忆与上下文管理](agent-5.md) →

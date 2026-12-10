@@ -37,6 +37,10 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Effective context engineering for AI agents（Anthropic）](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)：上下文越长、回忆越不准的问题，以及压缩、笔记、子 Agent 三种对策
+
 ---
 
 ← 上一课：[任务拆解与规划](agent-4.md) · 下一课：[多 Agent 协作](agent-6.md) →

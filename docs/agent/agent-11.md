@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Playwright for Python](https://playwright.dev/python/docs/intro)：浏览器自动化的主流工具
+- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)：让 Agent 操作网页之前，先看看它可能被网页内容带偏的风险
+
 ---
 
 ← 上一课：[失败恢复与自纠错](agent-10.md) · 下一课：[Agent 综合实战](agent-12.md) →

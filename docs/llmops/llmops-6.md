@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Google SRE Book 目录](https://sre.google/sre-book/table-of-contents/)：第 13–15 章：应急响应、事故管理和复盘
+- [Monitoring Distributed Systems（Google SRE Book 第 6 章）](https://sre.google/sre-book/monitoring-distributed-systems/)：演习前先确认告警真的能送达
+
 ---
 
 ← 上一课：[Badcase 回流与迭代闭环](llmops-5.md)

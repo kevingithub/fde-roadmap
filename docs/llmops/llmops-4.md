@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [LiteLLM · Fallbacks（模型故障切换）](https://docs.litellm.ai/docs/proxy/reliability)：主模型出错时自动切换到备用模型
+- [超时、重试和抖动回退（Amazon Builders' Library 中文版）](https://aws.amazon.com/cn/builders-library/timeouts-retries-and-backoff-with-jitter/)：重试和退避的基本功
+
 ---
 
 ← 上一课：[版本管理、灰度与回滚](llmops-3.md) · 下一课：[Badcase 回流与迭代闭环](llmops-5.md) →

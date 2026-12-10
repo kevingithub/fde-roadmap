@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Monitoring Distributed Systems（Google SRE Book 第 6 章）](https://sre.google/sre-book/monitoring-distributed-systems/)：延迟、流量、错误、饱和度四个黄金信号，同样适用于 AI 服务
+- [Langfuse 文档（开源的 LLM 追踪、评测、Prompt 管理）](https://langfuse.com/docs)：质量、成本、延迟的看板和告警
+
 ---
 
 下一课：[成本治理与模型路由](llmops-2.md) →

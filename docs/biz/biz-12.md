@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- 本仓库：[面试准备 · 现场 case 演练](../../interview/case-drills.md)：6 个现场 case 场景、30 分钟答题结构和评分表
+- [What are Forward Deployed Engineers（The Pragmatic Engineer）](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers)：FDE 在客户现场的真实工作方式
+
 ---
 
 ← 上一课：[案例包装](biz-11.md)

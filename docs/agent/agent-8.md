@@ -37,6 +37,11 @@ HITL（人在回路）是在关键步骤留人工关卡：发给客户前、改�
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [LangGraph · Interrupts（人工介入与断点恢复）](https://docs.langchain.com/oss/python/langgraph/interrupts)：在流程中途暂停、等人确认后再继续的实现方式
+- [Building effective agents（Anthropic）](https://www.anthropic.com/engineering/building-effective-agents)：什么时候该在关键节点加人工检查
+
 ---
 
 ← 上一课：[接入企业入口](agent-7.md) · 下一课：[Agent 评测与可观测](agent-9.md) →

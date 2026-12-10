@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Function calling（OpenAI 文档）](https://developers.openai.com/api/docs/guides/function-calling)：工具调用的完整流程和定义工具的最佳实践
+- [Writing effective tools for agents（Anthropic）](https://www.anthropic.com/engineering/writing-tools-for-agents)：工具该怎么设计、怎么写描述，模型才用得对
+
 ---
 
 ← 上一课：[RAG 召回、重排与引用](llm-5.md) · 下一课：[模型选型与成本核算](llm-7.md) →

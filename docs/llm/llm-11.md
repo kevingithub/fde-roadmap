@@ -37,6 +37,12 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [vLLM · OpenAI-Compatible Server](https://docs.vllm.ai/en/stable/serving/openai_compatible_server/)：自己部署开源模型并提供 OpenAI 兼容接口，数据不出域
+- [《中华人民共和国个人信息保护法》全文（网信办）](https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm)：做数据流图前先看一遍个人信息处理的基本规则
+- 本仓库：[模板 pii-mask](../../templates/pii-mask/)：数据进模型之前的脱敏函数
+
 ---
 
 ← 上一课：[多模态与文档理解](llm-10.md) · 下一课：[LLM 方案综合实战](llm-12.md) →

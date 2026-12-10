@@ -37,6 +37,12 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Introducing Contextual Retrieval（Anthropic）](https://www.anthropic.com/engineering/contextual-retrieval)：切片丢了上下文会怎样，以及给每个切片补上下文的做法
+- [Enhancing RAG with contextual retrieval（Claude Cookbook）](https://platform.claude.com/cookbook/capabilities-contextual-embeddings-guide)：上面这篇文章的完整代码实现
+- 本仓库：[模板 rag-eval](../../templates/rag-eval/)：对比「每段单独成块」和「每块加上标题」两种切法的命中率
+
 ---
 
 ← 上一课：[Embedding 与向量检索原理](llm-3.md) · 下一课：[RAG 召回、重排与引用](llm-5.md) →

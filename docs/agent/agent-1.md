@@ -37,6 +37,11 @@ Agent 的核心是一个循环：模型思考下一步→决定调哪个工具�
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Building effective agents（Anthropic）](https://www.anthropic.com/engineering/building-effective-agents)：增强型 LLM、工作流、Agent 三层概念，以及什么时候该用 Agent
+- [Effective context engineering for AI agents（Anthropic）](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)：把 Agent 定义为「在循环里自主调用工具的 LLM」，并讲了长任务的上下文管理
+
 ---
 
 下一课：[LangGraph 状态机](agent-2.md) →

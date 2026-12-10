@@ -37,6 +37,12 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Building effective agents（Anthropic）](https://www.anthropic.com/engineering/building-effective-agents)：其中「Routing」一节讲了简单问题走小模型、难题走大模型
+- 本仓库：[国内平台专章 3 · 火山方舟（含成本算法）](../../docs/cn-stack/cn-3.md)：按 token 估算月成本的公式和算例
+- 本仓库：[业务模板 · ROI 测算表](../../templates/biz/roi.md)：把成本放进 ROI 表，跟老板讲清楚多久回本
+
 ---
 
 ← 上一课：[工具调用 Function Calling](llm-6.md) · 下一课：[评测入门 Eval](llm-8.md) →

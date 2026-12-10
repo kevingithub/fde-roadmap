@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [超时、重试和抖动回退（Amazon Builders' Library 中文版）](https://aws.amazon.com/cn/builders-library/timeouts-retries-and-backoff-with-jitter/)：后台任务失败重试怎么做才不会把下游压垮
+- [Google SRE Book 目录](https://sre.google/sre-book/table-of-contents/)：第 24 章讲分布式环境下的定时任务
+
 ---
 
 ← 上一课：[文件上传与对象存储](backend-5.md) · 下一课：[Docker 打包](backend-7.md) →

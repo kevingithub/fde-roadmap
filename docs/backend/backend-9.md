@@ -37,6 +37,11 @@ webhook 是反向通知：事件发生时你主动 POST 给对方的地址。要
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Designing robust and predictable APIs with idempotency（Stripe）](https://stripe.com/blog/idempotency)：对外 API 的幂等设计
+- [超时、重试和抖动回退（Amazon Builders' Library 中文版）](https://aws.amazon.com/cn/builders-library/timeouts-retries-and-backoff-with-jitter/)：调用方的超时和重试策略
+
 ---
 
 ← 上一课：[云服务器部署](backend-8.md) · 下一课：[监控、备份与排障](backend-10.md) →

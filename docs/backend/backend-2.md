@@ -37,6 +37,10 @@ FastAPI 自动生成接口文档页：每个接口的参数、示例、响应结
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [FastAPI 中文教程](https://fastapi.tiangolo.com/zh/tutorial/)：官方中文教程，每个例子都能直接运行
+
 ---
 
 ← 上一课：[Python 工程基础](backend-1.md) · 下一课：[数据库与 ORM](backend-3.md) →

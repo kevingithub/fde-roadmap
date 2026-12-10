@@ -37,6 +37,12 @@ webhook 是平台把消息事件推给你的服务，你处理完再调平台接
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [飞书 · 自定义机器人使用指南](https://open.feishu.cn/document/client-docs/bot-v3/add-custom-bot)：飞书群机器人：webhook、消息格式、签名校验
+- [企业微信 · 群机器人配置说明](https://developer.work.weixin.qq.com/document/path/91770)：企业微信群机器人的做法几乎一样
+- 本仓库：[模板 feishu-bot](../../templates/feishu-bot/)：带签名校验、自动截断的推送脚本
+
 ---
 
 ← 上一课：[多 Agent 协作](agent-6.md) · 下一课：[人机协同 HITL](agent-8.md) →

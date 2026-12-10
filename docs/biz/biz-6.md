@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [《前线部署工程师》（范冰，免费在线阅读）](https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer)：中文的 FDE 入门书，梳理了这个岗位在客户现场的工作方式
+- 本仓库：[面试准备 · 题库](../../interview/question-bank.md)：题库第 29 题：一线不愿意用你的系统怎么办
+
 ---
 
 ← 上一课：[报价与商务模式](biz-5.md) · 下一课：[异议处理](biz-7.md) →

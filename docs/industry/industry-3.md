@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)：质检单、纸质报告数字化的常用工具
+- 本仓库：[面试准备 · 现场 case 演练](../../interview/case-drills.md)：现场 case 演练第 3 个场景就是工厂质检报告
+
 ---
 
 ← 上一课：[零售与电商场景](industry-2.md) · 下一课：[金融、医疗等强监管场景](industry-4.md) →

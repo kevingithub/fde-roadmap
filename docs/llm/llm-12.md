@@ -37,6 +37,12 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Building effective agents（Anthropic）](https://www.anthropic.com/engineering/building-effective-agents)：先用最简单的方案，确实需要时再加复杂度
+- [Your AI Product Needs Evals（Hamel Husain）](https://hamel.dev/blog/posts/evals/)：评测报告该写什么
+- 本仓库：[国内平台专章 5 · 综合实战](../../docs/cn-stack/cn-5.md)：一个完整的端到端交付练习，可以直接拿来当本课题目
+
 ---
 
 ← 上一课：[私有化与数据安全](llm-11.md)

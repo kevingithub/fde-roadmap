@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Designing robust and predictable APIs with idempotency（Stripe）](https://stripe.com/blog/idempotency)：幂等键的设计，同步任务重复跑也不会出错
+- [超时、重试和抖动回退（Amazon Builders' Library 中文版）](https://aws.amazon.com/cn/builders-library/timeouts-retries-and-backoff-with-jitter/)：同步失败后怎么重试才安全
+
 ---
 
 ← 上一课：[没有 API 的老系统怎么对接](enterprise-4.md) · 下一课：[企业对接综合实战](enterprise-6.md) →

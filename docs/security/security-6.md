@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)：安全问卷里 AI 相关的题，大多能对应到这十项风险
+- [OWASP Authentication Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)：传统的鉴权问题照样会被问到
+
 ---
 
 ← 上一课：[审计日志与事故响应](security-5.md)

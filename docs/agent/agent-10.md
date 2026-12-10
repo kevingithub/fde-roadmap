@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [超时、重试和抖动回退（Amazon Builders' Library 中文版）](https://aws.amazon.com/cn/builders-library/timeouts-retries-and-backoff-with-jitter/)：超时、重试、指数退避加随机抖动，为什么缺一不可
+- [Designing robust and predictable APIs with idempotency（Stripe）](https://stripe.com/blog/idempotency)：幂等键：让重试不会造成重复操作
+
 ---
 
 ← 上一课：[Agent 评测与可观测](agent-9.md) · 下一课：[浏览器操作 Agent](agent-11.md) →

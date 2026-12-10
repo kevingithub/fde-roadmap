@@ -37,6 +37,12 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Building effective agents（Anthropic）](https://www.anthropic.com/engineering/building-effective-agents)：附录里有两个 Agent 在真实业务中落地的例子
+- 本仓库：[国内平台专章 5 · 综合实战](../../docs/cn-stack/cn-5.md)：一个可以直接当本课结业项目的完整练习
+- 本仓库：[模板 return-report](../../templates/return-report/)：每周跑一次的退货原因分类和报告
+
 ---
 
 ← 上一课：[浏览器操作 Agent](agent-11.md)

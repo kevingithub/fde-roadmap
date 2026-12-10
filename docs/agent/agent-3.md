@@ -37,6 +37,12 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Dify 文档](https://docs.dify.ai)：Dify 工作流和 API 文档
+- 本仓库：[国内平台专章 2 · 扣子工作流](../../docs/cn-stack/cn-2.md)：扣子工作流的搭建、测试和 API 调用
+- 本仓库：[模板 coze-workflow](../../templates/coze-workflow/)：一个可以照着搭的工作流说明，和从代码里调用它的脚本
+
 ---
 
 ← 上一课：[LangGraph 状态机](agent-2.md) · 下一课：[任务拆解与规划](agent-4.md) →

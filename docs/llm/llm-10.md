@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)：中文 OCR 和文档解析，图片、扫描件转成结构化数据
+- [MinerU（PDF 转 Markdown/JSON）](https://github.com/opendatalab/MinerU)：复杂版面的 PDF 转 Markdown/JSON，做 RAG 前的预处理
+
 ---
 
 ← 上一课：[幻觉、拒答与可靠性](llm-9.md) · 下一课：[私有化与数据安全](llm-11.md) →

@@ -37,6 +37,11 @@ SQLite 是单文件数据库，零运维，适合原型、单机、小数据量�
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Alembic Tutorial](https://alembic.sqlalchemy.org/en/latest/tutorial.html)：SQLAlchemy 项目的表结构迁移工具
+- [FastAPI 中文教程](https://fastapi.tiangolo.com/zh/tutorial/)：教程里有接入 SQL 数据库的章节
+
 ---
 
 ← 上一课：[FastAPI 入门](backend-2.md) · 下一课：[登录与权限](backend-4.md) →

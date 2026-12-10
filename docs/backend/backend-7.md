@@ -37,6 +37,11 @@ compose 编排多服务：应用、数据库、队列一条命令一起起，服
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Docker Compose Quickstart](https://docs.docker.com/compose/gettingstarted/)：用 Compose 一条命令起多个服务
+- [十二要素应用（The Twelve-Factor App 中文版）](https://12factor.net/zh_cn/)：第三条「在环境中存储配置」：密钥不进镜像
+
 ---
 
 ← 上一课：[异步任务与定时任务](backend-6.md) · 下一课：[云服务器部署](backend-8.md) →

@@ -37,6 +37,11 @@ checkpoint 是把每一步的 state 存下来：任务中断（部署、崩溃�
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [LangGraph](https://github.com/langchain-ai/langgraph)：LangGraph 源码和示例
+- [LangGraph · Interrupts（人工介入与断点恢复）](https://docs.langchain.com/oss/python/langgraph/interrupts)：状态持久化、断点和恢复是怎么实现的
+
 ---
 
 ← 上一课：[Agent 基本循环](agent-1.md) · 下一课：[Dify / n8n 低代码工作流](agent-3.md) →

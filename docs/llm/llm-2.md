@@ -37,6 +37,11 @@ few-shot 是给模型看几个「输入→合格输出」的例子，比写十�
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Prompt engineering overview（Claude 文档）](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)：提示词工程的总览，从什么时候该改提示词讲起
+- [Effective context engineering for AI agents（Anthropic）](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)：从「写提示词」到「管理上下文」：什么该塞进去、什么该砍掉
+
 ---
 
 ← 上一课：[LLM API 与结构化输出](llm-1.md) · 下一课：[Embedding 与向量检索原理](llm-3.md) →

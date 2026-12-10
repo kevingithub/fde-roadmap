@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [Monitoring Distributed Systems（Google SRE Book 第 6 章）](https://sre.google/sre-book/monitoring-distributed-systems/)：该监控什么、什么情况才值得半夜叫醒人
+- [Google SRE Book 目录](https://sre.google/sre-book/table-of-contents/)：第 15 章讲复盘文化：怎么写一份不甩锅的故障复盘
+
 ---
 
 ← 上一课：[API 对接客户系统](backend-9.md) · 下一课：[性能与成本优化](backend-11.md) →

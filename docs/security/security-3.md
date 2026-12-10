@@ -37,6 +37,11 @@
 - [ ] 能用自己的话把这一课的核心概念讲给别人听
 - [ ] 产出（代码、文档或数据）已留档，能作为案例素材
 
+## 延伸资源
+
+- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)：第一条风险就是提示注入
+- 本仓库：[模板 injection-tests](../../templates/injection-tests/)：10 条攻击话术 + 自动判定，防护前后各跑一次
+
 ---
 
 ← 上一课：[敏感数据识别、脱敏与加密](security-2.md) · 下一课：[合规基础：个保法与数据出境](security-4.md) →
