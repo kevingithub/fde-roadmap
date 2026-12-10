@@ -1,0 +1,50 @@
+{
+  "quality_defect": {
+    "label": "质量缺陷",
+    "desc": "坏件、故障、做工差、用几次就坏",
+    "keywords": ["坏", "故障", "不转", "不工作", "失灵", "漏水", "开裂", "裂了", "断了", "异响", "做工", "质量差", "用了几次", "没反应", "充不进电", "broken", "defective", "stopped working", "leak", "crack"],
+    "action": "抽检同批次库存，把坏件照片和批次号发给工厂复核良率；问题集中在某个部件时，要求工厂出整改方案"
+  },
+  "not_as_described": {
+    "label": "与描述不符",
+    "desc": "颜色、材质、功能、容量与页面描述不一致",
+    "keywords": ["不符", "不一致", "色差", "跟图片", "和图片", "和描述", "跟描述", "虚标", "宣传", "没有这个功能", "not as described", "different from"],
+    "action": "逐条核对详情页文案和主图，把容易被误解的参数改成实测值；必要时补一张实拍对比图"
+  },
+  "size_fit": {
+    "label": "尺寸/适配问题",
+    "desc": "尺寸不合适、和其他设备不兼容",
+    "keywords": ["太小", "太大", "尺寸", "放不下", "装不下", "不兼容", "适配", "接口不对", "too small", "too big", "doesn't fit", "not compatible"],
+    "action": "在详情页首屏放尺寸图和兼容清单；考虑在下单页加一个尺寸确认提示"
+  },
+  "usability": {
+    "label": "难用/说明不清",
+    "desc": "不会用、步骤复杂、说明书看不懂",
+    "keywords": ["不会用", "看不懂", "说明书", "太复杂", "很难用", "麻烦", "连不上", "配对", "找不到", "confusing", "hard to use", "instructions", "can't connect", "pair"],
+    "action": "把客服最常回答的 3 个问题做成快速上手卡片随包附送，同时录一个 60 秒视频挂到详情页"
+  },
+  "shipping_damage": {
+    "label": "运输破损",
+    "desc": "到货时外包装或商品已损坏",
+    "keywords": ["压坏", "破损", "摔坏", "包装烂", "盒子烂", "运输", "快递", "arrived damaged", "damaged in shipping", "box was crushed"],
+    "action": "复核包装方案（加内衬或换更硬的外箱），统计破损是否集中在某个仓或某条物流线路"
+  },
+  "missing_parts": {
+    "label": "缺件/少配件",
+    "desc": "少配件、少螺丝、少说明书",
+    "keywords": ["缺", "少了", "没有配", "少配件", "少螺丝", "没收到", "missing", "not included"],
+    "action": "检查打包工序，在包装清单上加核对勾选；缺件多的 SKU 改为称重出库"
+  },
+  "changed_mind": {
+    "label": "不想要了/买错了",
+    "desc": "主观原因：买错、不需要、找到更便宜的",
+    "keywords": ["不想要", "买错", "不需要", "拍错", "更便宜", "不喜欢", "changed my mind", "ordered by mistake", "no longer need", "found cheaper"],
+    "action": "属于正常退货，不单独整改；占比异常升高时，看看是不是价格或竞品出了变化"
+  },
+  "other": {
+    "label": "其他",
+    "desc": "以上都不是，或信息不足",
+    "keywords": [],
+    "action": "人工抽看这部分原文，如果反复出现同一类原因，就新增一个类别"
+  }
+}

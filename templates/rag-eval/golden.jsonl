@@ -1,0 +1,30 @@
+{"id": "q01", "question": "签收后几天内可以无理由退货？", "relevant": ["return-policy"]}
+{"id": "q02", "question": "滤芯拆封了还能七天无理由吗？", "relevant": ["return-policy"]}
+{"id": "q03", "question": "退款多久能到账？", "relevant": ["return-policy"]}
+{"id": "q04", "question": "密封圈坏了保修多久？", "relevant": ["warranty"]}
+{"id": "q05", "question": "自己拆过机还能保修吗？", "relevant": ["warranty"]}
+{"id": "q06", "question": "买多少钱包邮？", "relevant": ["shipping"]}
+{"id": "q07", "question": "能发顺丰吗？", "relevant": ["shipping"]}
+{"id": "q08", "question": "榨汁杯充满电要多久？", "relevant": ["jb01-manual"]}
+{"id": "q09", "question": "榨汁杯能放洗碗机吗？", "relevant": ["jb01-manual"]}
+{"id": "q10", "question": "榨汁杯显示 E2 是什么意思？", "relevant": ["jb01-troubleshooting"]}
+{"id": "q11", "question": "榨汁杯按了开关没反应怎么办？", "relevant": ["jb01-troubleshooting"]}
+{"id": "q12", "question": "体脂秤搜不到设备怎么办？", "relevant": ["tz02-pairing"]}
+{"id": "q13", "question": "体脂秤怎么改成斤？", "relevant": ["tz02-pairing"]}
+{"id": "q14", "question": "一台秤能给几个人用？", "relevant": ["tz02-pairing"]}
+{"id": "q15", "question": "YS-03 能用 YS-F1 滤芯吗？", "relevant": ["ys03-filter"]}
+{"id": "q16", "question": "饮水机多久换一次滤芯？", "relevant": ["ys03-filter"]}
+{"id": "q17", "question": "SN-04 能装下冬天的厚被子吗？", "relevant": ["sn04-specs"]}
+{"id": "q18", "question": "收纳箱能承重多少？", "relevant": ["sn04-specs"]}
+{"id": "q19", "question": "怎么开专票？", "relevant": ["invoice"]}
+{"id": "q20", "question": "店铺能看到我的体重数据吗？", "relevant": ["privacy"]}
+{"id": "q21", "question": "杯子里东西塞太满，机器停了还报错，怎么办？", "relevant": ["jb01-troubleshooting"]}
+{"id": "q22", "question": "我想把我的个人数据全部清掉", "relevant": ["privacy"]}
+{"id": "q23", "question": "快递送来时箱子瘪了，可以不收吗？", "relevant": ["shipping"]}
+{"id": "q24", "question": "公司报销要准备什么？", "relevant": ["invoice"]}
+{"id": "q25", "question": "猫喝水的机器多长时间要保养一次？", "relevant": ["ys03-filter"]}
+{"id": "q26", "question": "体重秤和手机怎么连起来？", "relevant": ["tz02-pairing"]}
+{"id": "q27", "question": "货一般什么时候寄出？", "relevant": ["shipping"]}
+{"id": "q28", "question": "东西坏了能修吗，要不要钱？", "relevant": ["warranty"]}
+{"id": "q29", "question": "退回去的钱什么时候到？", "relevant": ["return-policy"]}
+{"id": "q30", "question": "这个箱子装一床双人被够不够？", "relevant": ["sn04-specs"]}
