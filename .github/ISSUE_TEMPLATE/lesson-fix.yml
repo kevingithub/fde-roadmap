@@ -1,0 +1,22 @@
+name: 内容勘误
+description: 课程内容有错误、链接失效或者已经过时
+title: "[勘误] 第 N 课 · 问题简述"
+labels: ["fix"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: 哪一页
+      description: 文件路径或页面链接
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: 问题是什么
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 建议怎么改（有出处更好）

@@ -1,0 +1,47 @@
+name: 分享面经
+description: 分享一次 FDE 或相关岗位的面试经历（可以匿名）
+title: "[面经] 公司 · 岗位 · 年月"
+labels: ["interview"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: 公司 · 岗位
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: 面试时间（年月）
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: 结果
+      options: [通过, 未通过, 等待中, 不方便透露]
+  - type: textarea
+    id: process
+    attributes:
+      label: 流程
+      description: 几轮、每轮的形式、时长、面试官角色
+    validations:
+      required: true
+  - type: textarea
+    id: questions
+    attributes:
+      label: 问到了什么
+      description: 项目、技术、现场 case、其他。不要泄露你签过保密协议的内容
+    validations:
+      required: true
+  - type: textarea
+    id: advice
+    attributes:
+      label: 准备建议和感受
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 内容是我的真实经历，没有面试官或其他候选人的个人信息
+          required: true

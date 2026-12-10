@@ -1,0 +1,40 @@
+name: 分享交付案例
+description: 分享你照着路线做完的项目或真实客户交付的案例
+title: "[案例] 行业 · 场景"
+labels: ["case"]
+body:
+  - type: input
+    id: scenario
+    attributes:
+      label: 行业和场景
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题：客户原来怎么做，损失多少
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: 方案：做了什么，为什么这么选
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 结果：数字和客户反馈（没有就写「待测」，不要估）
+    validations:
+      required: true
+  - type: textarea
+    id: lessons
+    attributes:
+      label: 踩过的坑
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 已隐去客户名称和敏感信息，或已获得客户同意公开
+          required: true

@@ -1,0 +1,25 @@
+name: 推荐学习资源
+description: 给某一课推荐更好的学习资源或动手任务
+title: "[资源] 第 N 课 · 资源名"
+labels: ["resource"]
+body:
+  - type: input
+    id: lesson
+    attributes:
+      label: 对应哪一课
+      description: 比如「LLM 第 5 课」或者课程页面的链接
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: 资源链接
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么推荐
+      description: 它比现有资源好在哪？适合什么水平的人？
+    validations:
+      required: true

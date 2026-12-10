@@ -1,0 +1,45 @@
+name: 补充一份 FDE 岗位 JD
+description: 分享一份公开的 FDE 或相关岗位招聘信息，会整理进 jd/ 目录
+title: "[JD] 公司 · 岗位"
+labels: ["jd"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: 公司 / 团队
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: 岗位名称
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 来源
+      description: 官方招聘页链接，或者说明发布渠道（社区、公众号等）和发布时间
+    validations:
+      required: true
+  - type: input
+    id: city
+    attributes:
+      label: 城市
+  - type: textarea
+    id: requirements
+    attributes:
+      label: 职责和要求（请用自己的话概括，不要整段复制）
+    validations:
+      required: true
+  - type: input
+    id: salary
+    attributes:
+      label: 薪资（只填招聘页或公开报道明确给出的）
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 这是公开发布的招聘信息，我没有填写招聘人的个人信息
+          required: true
