@@ -2,7 +2,7 @@
 
 Forward Deployed Engineer（FDE，前线部署工程师）要做的事：听懂客户业务，问出真正要解决的问题；自己动手搭出能用的 AI 方案，和客户一起验证；推到上线、有人在用，对结果负责。
 
-这是一条 72 课、8 条线、18 周的学习路线，总投入约 119 小时。每课都有一页单独的讲解（在 [`docs/`](docs/README.md) 里，点课名进入）：核心概念讲透、一个具体例子、常见坑、动手任务和验收标准——**学完不算过，做完并达到验收标准才算**。
+这是一条 72 课、8 条线、18 周的学习路线，总投入约 119 小时。每课都有一页单独的讲解（在 [`docs/`](docs/README.md) 里，点课名进入）：核心概念讲透、一个具体例子、常见坑、动手任务、验收标准和延伸资源——**学完不算过，做完并达到验收标准才算**。
 
 ## 适合谁
 
@@ -16,6 +16,31 @@ Forward Deployed Engineer（FDE，前线部署工程师）要做的事：听懂�
 2. **进阶篇（第 13–18 周）**：企业系统对接、数据安全与合规、模型运维、行业业务。这是客户现场最常卡住的地方。
 3. 每课先学再做，动手任务尽量挂在你手头的真实项目上；做完把产出（代码、文档、数据）留好，那就是你的案例素材。
 4. Fork 这个仓库，在下面的清单里勾掉你做完的课；每周写一篇进展，公开记录比私下努力更容易坚持。
+
+### 已经会写后端？试试 8 周快车道
+
+18 周对已经有工程经验、想尽快去面试的人来说偏长。可以这样压缩：
+
+| 模块 | 怎么处理 | 课数 |
+| --- | --- | --- |
+| LLM 落地、Agent 与工作流、业务与沟通 | 全做 | 36 |
+| 数据安全 1–3、LLMOps 1–2、企业系统对接 2 | 只做这几课 | 6 |
+| 后端与部署 | 只做 7（Docker）、8（云部署）、10（监控） | 3 |
+| [国内平台专章](docs/cn-stack/README.md) | 目标是国内大厂或国内客户就做 | 5 |
+
+合计约 85 小时，8 周下来每周 10 小时左右。Agent 第 12 课的结业项目直接做成真实客户的项目，一份工作同时练三条线。
+
+## 除了 72 课，这里还有
+
+| 板块 | 内容 |
+| --- | --- |
+| [国内平台专章](docs/cn-stack/README.md) | 扣子、火山方舟、飞书，5 课加餐，配可运行代码 |
+| [可运行模板](templates/README.md) | 退货原因周报、RAG 评测、方舟调用、扣子工作流调用、飞书推送、敏感信息脱敏、提示注入自测，离线就能跑，都配了测试 |
+| [业务模板](templates/biz/README.md) | 访谈记录、问题定义、ROI、一页纸方案、三档报价、试点计划、上线复盘 |
+| [大厂 FDE 岗位库](jd/README.md) | 把真实 JD 拆成能力清单，对应到具体课程（非官方整理） |
+| [面试准备](interview/README.md) | 40 道题和答题要点、6 个现场 case 演练、故事库模板、面经收集 |
+| [真实案例](cases/README.md) | 照着路线在真实客户身上做的项目，数字只写测出来的 |
+| [延伸资源总表](docs/resources.md) | 每课 2–3 条精选资料，以官方文档和一手资料为主 |
 
 ## 路线总览
 
@@ -372,10 +397,19 @@ Forward Deployed Engineer（FDE，前线部署工程师）要做的事：听懂�
 
 ## 贡献
 
-这条路线来自真实学习过程，还在持续更新。欢迎提 Issue 或 PR：
+这条路线来自真实学习过程，还在持续更新。欢迎提 Issue 或 PR，每类都有现成的模板：
 
-- 某一课有更好的学习资源或动手任务
-- 你在客户现场遇到、但路线里没覆盖的问题
-- 你照着做完某一课的产出和踩坑记录
+- 某一课有更好的学习资源或动手任务：[推荐资源](https://github.com/kevingithub/fde-roadmap/issues/new?template=resource.yml)
+- 你见到的 FDE 岗位 JD：[补充 JD](https://github.com/kevingithub/fde-roadmap/issues/new?template=jd.yml)
+- 你的面试经历：[分享面经](https://github.com/kevingithub/fde-roadmap/issues/new?template=interview-experience.yml)
+- 你照着做完的项目或客户交付：[分享案例](https://github.com/kevingithub/fde-roadmap/issues/new?template=case-study.yml)
+- 内容有错或过时：[内容勘误](https://github.com/kevingithub/fde-roadmap/issues/new?template=lesson-fix.yml)
+
+规则见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 如果这份路线对你有用，点个 Star，让更多想转 FDE 的人看到它。
+
+## 声明与许可
+
+- 本仓库是个人整理的学习材料，**非官方**，和文中提到的任何公司、平台都没有关系。岗位信息以招聘方官方渠道为准。
+- 文档采用 [CC BY-SA 4.0](LICENSE) 许可，`templates/` 下的代码采用 [MIT](LICENSE-CODE) 许可。

@@ -1,0 +1,12 @@
+本仓库的文档内容（docs/、jd/、interview/、cases/、templates/biz/ 以及各级 README 等 Markdown 文件）
+采用 知识共享 署名-相同方式共享 4.0 国际许可协议（CC BY-SA 4.0）授权。
+
+你可以自由地分享、改编这些内容，包括商业用途，但需要：
+  - 署名：注明出处（本仓库链接），并说明是否做了修改；
+  - 相同方式共享：基于本内容改编的作品，须以相同的许可协议发布。
+
+许可协议全文：https://creativecommons.org/licenses/by-sa/4.0/legalcode.zh-hans
+
+templates/ 目录下的代码（.py 等文件）采用 MIT 许可，见 LICENSE-CODE。
+
+Copyright (c) 2026 kevingithub
